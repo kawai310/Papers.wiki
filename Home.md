@@ -15,9 +15,9 @@
 | 13 | Helping visually impaired users properly aim a camera | 視覚障害者の撮影支援、平林君から紹介 | [Paper, BibTex][13] |
 | 14 | Supporting blind photography | 視覚障害者の撮影支援、平林君から紹介 | [Paper, BibTex][14] |
 | 15 | VisPhoto: Photography for People with Visual Impairment as Post-Production of Omni-Directional Camera Image | 視覚障害者の撮影支援、平林君のVisPhoto | [Paper, BibTex][15] |
-| 16 | Detecting Traversable Area and Water Hazards for the Visually Impaired with a pRGB-D Sensor | ウェアラブルなセンサーカメラで視覚障害者の水たまりの回避を支援<br>MDPIという掲載ジャーナルは以前はハゲタカでは？と言われていたこともあり、当たり外れがある模様 | [Paper, BibTex][16] |
-| 17 | OrCam MyEye2 | TD | TD |
-| 18 | OrCam MyEye2 | TD | TD |
+| 16 | Detecting Traversable Area and Water Hazards for the Visually Impaired with a pRGB-D Sensor | ウェアラブルな広角（対角110°）センサーカメラで視覚障害者の水たまりの回避を支援<br>MDPIという掲載ジャーナルは以前はハゲタカでは？と言われていたこともあり、当たり外れがある模様 | [Paper, BibTex][16] |
+| 17 | Enhancing perception for the visually impaired with deep learning techniques and low-cost wearable sensors | TD | TD |
+| 18 |  | TD | TD |
 | 19 | Envision AI | TD | TD |
 | 20 | OrCam MyEye2 | TD | TD |
 | 21 | OrCam MyEye2 | TD | TD |
